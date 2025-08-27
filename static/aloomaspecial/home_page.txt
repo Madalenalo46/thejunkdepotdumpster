@@ -1,0 +1,49 @@
+ <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How soon can I get a dumpster delivered?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Same-day delivery is available for most orders, depending on scheduling and availability.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I rent a dumpster for more than a week?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. We offer flexible rental periods, from short-term to extended timelines, depending on your needs.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Are there materials I cannot place in the dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Hazardous waste, paints, chemicals, and electronics are prohibited. We provide a detailed list during scheduling.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can the dumpster be placed on a city street in front of my business?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">In most municipalities, placing a roll off dumpster bin on a public street requires a permit from the city's department of public works or a similar entity. You, as the renter, are typically responsible for securing this permit before we can schedule the delivery.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is the most common prohibited item people try to throw away?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The most common prohibited items are tires and wet paint. Landfills do not accept them, and they must be disposed of through proper channels. We provide a full list of prohibited items to every customer to ensure a smooth and compliant rental experience.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How does the payment process work? Do I pay upfront or after?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">To reserve your dumpster and schedule your delivery, we require payment at the time of booking. We accept all major credit cards for a simple and secure transaction.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+       </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
